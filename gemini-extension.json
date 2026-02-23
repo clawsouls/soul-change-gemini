@@ -1,0 +1,12 @@
+{
+  "name": "soul-change",
+  "version": "1.0.0",
+  "description": "Give your AI a soul. Browse 80+ AI personas and apply them to Gemini CLI.",
+  "mcpServers": {
+    "soul-change": {
+      "command": "node",
+      "args": ["${extensionPath}${/}server.js"],
+      "cwd": "${extensionPath}"
+    }
+  }
+}
